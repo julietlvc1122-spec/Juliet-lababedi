@@ -1,7 +1,7 @@
 .heading {
   display: flex;
   align-items: center;
-  background-color: aqua;
+  background-color: silver;
 }
 .heading ul {
   padding: 0;
@@ -15,4 +15,13 @@ h1 {
   flex: 0 0 52%;
   display: flex;
   justify-content: end;
+}
+.box1 {
+  /* flex: content; */
+  max-width: 60ch;
+  align-items: center;
+  text-align: center;
+  margin: 50px 450px;
+  padding: 50px;
+  border: 2px solid black;
 }

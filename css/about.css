@@ -48,3 +48,30 @@ img {
 .pic {
   padding-top: 30px;
 }
+.kayak {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  padding-top: 5px;
+  column-gap: 20px;
+  width: 90%;
+  max-width: 500px;
+  min-height: 10vh;
+  margin: 0 auto;
+  gap: 10px;
+  border-radius: 20px;
+  border: 2px solid black;
+  background-color: gray;
+}
+.boat {
+  padding-top: 50px;
+  height: 300px;
+}
+.par {
+  padding-right: 20px;
+}
+footer {
+  min-height: 40vh;
+  background-color: gray;
+  border-top: 2px solid black;
+}

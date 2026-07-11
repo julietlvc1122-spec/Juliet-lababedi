@@ -11,6 +11,9 @@
   gap: 20px;
   flex: 0 0 48%;
 }
+main {
+  padding: 20px;
+}
 h1 {
   flex: 0 0 52%;
   display: flex;
@@ -48,7 +51,8 @@ img {
 .pic {
   padding-top: 30px;
 }
-.kayak {
+.kayak,
+.animals {
   display: grid;
   grid-template-columns: 1fr 1fr;
   justify-content: center;
@@ -63,15 +67,23 @@ img {
   border: 2px solid black;
   background-color: gray;
 }
-.boat {
+
+.boat,
+.ani {
   padding-top: 50px;
   height: 300px;
 }
 .par {
   padding-right: 20px;
 }
+
 footer {
-  min-height: 40vh;
+  margin-top: 60px;
+  padding-top: 10px;
+  min-height: 20vh;
   background-color: gray;
   border-top: 2px solid black;
+  text-align: end;
+}
+@media (width <= 1200px) {
 }

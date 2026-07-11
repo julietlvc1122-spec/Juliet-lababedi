@@ -1,0 +1,50 @@
+.heading {
+  display: flex;
+  align-items: center;
+  background-color: silver;
+}
+.heading ul {
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  flex: 0 0 48%;
+}
+h1 {
+  flex: 0 0 52%;
+  display: flex;
+  justify-content: end;
+}
+h2 {
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  background-color: beige;
+}
+img {
+  width: 200px;
+  image-orientation: center;
+}
+.wood {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  padding-top: 5px;
+  column-gap: 20px;
+  width: 90%;
+  max-width: 500px;
+  min-height: 10vh;
+  margin: 0 auto;
+  gap: 10px;
+  border-radius: 20px;
+  border: 2px solid black;
+  background-color: gray;
+}
+.child {
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  border-color: 2px solid black;
+}
+.pic {
+  padding-top: 30px;
+}

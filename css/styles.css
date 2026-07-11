@@ -16,12 +16,14 @@ h1 {
   display: flex;
   justify-content: end;
 }
-.box1 {
-  /* flex: content; */
-  max-width: 60ch;
-  align-items: center;
-  text-align: center;
-  margin: 50px 450px;
-  padding: 50px;
-  border: 2px solid black;
+
+main {
+  display: grid;
+  grid-template-columns: auto auto;
+  justify-content: center;
+  padding-top: 10px;
+  column-gap: 20px;
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
 }

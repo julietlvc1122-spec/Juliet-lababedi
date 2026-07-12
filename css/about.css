@@ -1,7 +1,15 @@
+* {
+  color: white;
+}
 .heading {
+  position: sticky;
+  top: 0;
+  z-index: 100%;
   display: flex;
   align-items: center;
-  background-color: silver;
+  background-color: #6495ed;
+  font-family: "Times New Roman", Times, serif;
+  border-bottom: 2px solid black;
 }
 .heading ul {
   padding: 0;
@@ -11,9 +19,17 @@
   gap: 20px;
   flex: 0 0 48%;
 }
-main {
-  padding: 20px;
+a {
+  color: white;
+  text-decoration: none;
 }
+a:hover {
+  color: navy;
+  text-decoration: underline;
+}
+/* main {
+  padding: 20px;
+} */
 h1 {
   flex: 0 0 52%;
   display: flex;
@@ -22,13 +38,14 @@ h1 {
 h2 {
   text-align: center;
   font-family: "Times New Roman", Times, serif;
-  background-color: beige;
+  background-color: #000080;
 }
 img {
   width: 200px;
   image-orientation: center;
 }
-.wood {
+.wood,
+.parent {
   display: grid;
   grid-template-columns: 1fr 1fr;
   justify-content: center;
@@ -41,12 +58,36 @@ img {
   gap: 10px;
   border-radius: 20px;
   border: 2px solid black;
-  background-color: gray;
+  background-color: #6495ed;
+}
+/*----this is for portfolio page .port class------*/
+.port {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  justify-content: center;
+  padding-top: 5px;
+  column-gap: 20px;
+  width: 90%;
+  max-width: 500px;
+  min-height: 10vh;
+  margin: 0 auto;
+  gap: 10px;
+  border-radius: 20px;
+  border: 2px solid black;
+  background-color: #6495ed;
 }
 .child {
   text-align: center;
   font-family: "Times New Roman", Times, serif;
   border-color: 2px solid black;
+  color: white;
+}
+/* -----this is for portfolio page child2------- */
+.child2 {
+  text-align: center;
+  font-family: "Times New Roman", Times, serif;
+  border-color: 2px solid black;
+  color: white;
 }
 .pic {
   padding-top: 30px;
@@ -65,7 +106,7 @@ img {
   gap: 10px;
   border-radius: 20px;
   border: 2px solid black;
-  background-color: gray;
+  background-color: #6495ed;
 }
 
 .boat,
@@ -76,12 +117,11 @@ img {
 .par {
   padding-right: 20px;
 }
-
 footer {
   margin-top: 60px;
   padding-top: 10px;
   min-height: 20vh;
-  background-color: gray;
+  background-color: #6495ed;
   border-top: 2px solid black;
   text-align: end;
 }

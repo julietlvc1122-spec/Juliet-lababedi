@@ -27,9 +27,6 @@ a:hover {
   color: navy;
   text-decoration: underline;
 }
-/* main {
-  padding: 20px;
-} */
 h1 {
   flex: 0 0 52%;
   display: flex;
@@ -46,22 +43,6 @@ img {
 }
 .wood,
 .parent {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  justify-content: center;
-  padding-top: 5px;
-  column-gap: 20px;
-  width: 90%;
-  max-width: 500px;
-  min-height: 10vh;
-  margin: 0 auto;
-  gap: 10px;
-  border-radius: 20px;
-  border: 2px solid black;
-  background-color: #6495ed;
-}
-/*----this is for portfolio page .port class------*/
-.port {
   display: grid;
   grid-template-columns: 1fr 1fr;
   justify-content: center;

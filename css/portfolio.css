@@ -33,6 +33,9 @@ a:hover {
   color: navy;
   text-decoration: underline;
 }
+.heretag {
+  text-decoration: underline;
+}
 h2 {
   text-align: center;
   font-family: "Times New Roman", Times, serif;
@@ -87,7 +90,7 @@ input {
   color: black;
 }
 footer {
-  margin-top: 90px;
+  margin-top: 110px;
   padding-top: 10px;
   min-height: 20vh;
   background-color: #6495ed;

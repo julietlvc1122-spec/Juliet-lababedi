@@ -10,6 +10,7 @@
   background-color: #6495ed;
   font-family: "Times New Roman", Times, serif;
   border-bottom: 2px solid black;
+  margin-bottom: 100px;
 }
 .heading ul {
   padding: 0;
@@ -17,7 +18,7 @@
   display: flex;
   justify-content: flex-end;
   gap: 20px;
-  flex: 0 0 48%;
+  flex: 0 0 40%;
 }
 h1 {
   flex: 0 0 52%;
@@ -71,11 +72,48 @@ img {
   width: 300px;
   height: 350px;
 }
+.form {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 30px;
+  align-items: center;
+}
+.button {
+  background-color: navy;
+  border-radius: 10px;
+  color: white;
+}
+input {
+  color: black;
+}
 footer {
-  margin-top: 60px;
+  margin-top: 90px;
   padding-top: 10px;
   min-height: 20vh;
   background-color: #6495ed;
   border-top: 2px solid black;
   text-align: end;
+}
+
+@media (width <= 600px) {
+  .bothprojects {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  .heading {
+    margin-bottom: 50px;
+    display: flex;
+    justify-self: left;
+    width: 100%;
+  }
+  .heading ul {
+    justify-content: right;
+    gap: 5px;
+    flex: 0 0 20%;
+  }
+  h1 {
+    margin-left: 10px;
+    justify-content: start;
+  }
 }
